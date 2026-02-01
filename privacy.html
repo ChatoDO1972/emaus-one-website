@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Emaús One</title>
+    <meta name="description"
+        content="Política de privacidad de la aplicación Emaús One para la gestión de retiros espirituales.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #7c3aed;
+            --primary-dark: #6d28d9;
+            --primary-light: #a78bfa;
+            --background: #0f0f23;
+            --surface: #1a1a2e;
+            --surface-light: #252542;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* Header */
+        header {
+            padding: 1rem 2rem;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: rgba(15, 15, 35, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        nav {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--primary-light);
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .back-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .back-link:hover {
+            color: var(--primary-light);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-light);
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+
+        ul,
+        ol {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            color: var(--text-muted);
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--primary-light);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background: var(--surface);
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--surface);
+            border-top: 1px solid rgba(124, 58, 237, 0.1);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+        }
+
+        .copyright {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                padding: 6rem 1.5rem 3rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">
+                <div class="logo-icon">✝️</div>
+                Emaús One
+            </a>
+            <a href="/" class="back-link">← Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Política de Privacidad</h1>
+        <p class="last-updated">Última actualización: 1 de febrero de 2026</p>
+
+        <p>
+            Esta Política de Privacidad describe cómo <strong>Emaús One</strong> ("nosotros", "la aplicación")
+            recopila, utiliza y protege la información cuando utilizas nuestra aplicación de escritorio
+            para la gestión de retiros espirituales.
+        </p>
+
+        <div class="highlight-box">
+            <p>
+                <strong>Resumen:</strong> Emaús One es una aplicación de escritorio que procesa datos
+                localmente en tu ordenador. Solo utilizamos servicios externos (Gmail) cuando tú
+                decides conectar tu cuenta para enviar correos electrónicos.
+            </p>
+        </div>
+
+        <h2>1. Información que Recopilamos</h2>
+
+        <h3>1.1 Datos de Participantes del Retiro</h3>
+        <p>La aplicación permite gestionar información de participantes, incluyendo:</p>
+        <ul>
+            <li>Nombres y apellidos</li>
+            <li>Información de contacto (teléfono, email)</li>
+            <li>Fecha de nacimiento</li>
+            <li>Información médica relevante (alergias, restricciones dietéticas)</li>
+            <li>Estado de inscripción y pagos</li>
+            <li>Asignaciones (habitación, mesa, servicios)</li>
+        </ul>
+        <p>
+            <strong>Importante:</strong> Estos datos se almacenan <strong>exclusivamente en tu ordenador</strong>,
+            en archivos locales. No se transmiten a ningún servidor externo.
+        </p>
+
+        <h3>1.2 Credenciales de Gmail (Opcional)</h3>
+        <p>
+            Si decides conectar tu cuenta de Gmail para enviar correos electrónicos desde la aplicación,
+            almacenamos de forma segura:
+        </p>
+        <ul>
+            <li>Tu dirección de correo electrónico</li>
+            <li>Tokens de autenticación OAuth 2.0 (no tu contraseña)</li>
+        </ul>
+
+        <h2>2. Uso de la API de Gmail</h2>
+
+        <h3>2.1 Propósito</h3>
+        <p>
+            La integración con Gmail permite enviar correos electrónicos a participantes del retiro
+            directamente desde la aplicación. Esto incluye:
+        </p>
+        <ul>
+            <li>Instrucciones de servicios a servidores</li>
+            <li>Comunicaciones generales a participantes</li>
+            <li>Listados de mesas a líderes y colíderes</li>
+        </ul>
+
+        <h3>2.2 Permisos Solicitados</h3>
+        <p>Solicitamos los siguientes permisos de Gmail:</p>
+        <ul>
+            <li><strong>gmail.send</strong>: Para enviar correos electrónicos en tu nombre</li>
+            <li><strong>userinfo.email</strong>: Para identificar tu cuenta de correo</li>
+        </ul>
+
+        <div class="highlight-box">
+            <p>
+                <strong>Nota:</strong> No accedemos a tus correos recibidos, contactos, ni ningún otro
+                dato de tu cuenta de Gmail más allá de lo estrictamente necesario para enviar correos.
+            </p>
+        </div>
+
+        <h3>2.3 Almacenamiento de Tokens</h3>
+        <p>
+            Los tokens de autenticación OAuth 2.0 se almacenan localmente en tu ordenador,
+            cifrados dentro de los archivos de configuración de la aplicación.
+            Nunca se transmiten a servidores de terceros.
+        </p>
+
+        <h2>3. Cómo Protegemos tu Información</h2>
+
+        <ul>
+            <li>
+                <strong>Almacenamiento local:</strong> Todos los datos se guardan en tu ordenador.
+                No utilizamos servidores en la nube para almacenar información de participantes.
+            </li>
+            <li>
+                <strong>OAuth 2.0:</strong> Utilizamos el protocolo de autenticación OAuth 2.0 de Google,
+                el estándar de seguridad más alto para acceso a cuentas.
+            </li>
+            <li>
+                <strong>Sin contraseñas:</strong> Nunca solicitamos ni almacenamos tu contraseña de Gmail.
+                Solo utilizamos tokens de acceso que puedes revocar en cualquier momento.
+            </li>
+        </ul>
+
+        <h2>4. Compartición de Datos</h2>
+
+        <p>
+            <strong>No compartimos, vendemos ni transferimos</strong> ningún dato personal a terceros.
+            La única comunicación externa que realiza la aplicación es:
+        </p>
+        <ul>
+            <li>Envío de correos electrónicos a través de tu cuenta de Gmail (cuando tú lo solicitas)</li>
+            <li>Autenticación con Google (para obtener/renovar tokens OAuth)</li>
+        </ul>
+
+        <h2>5. Tus Derechos</h2>
+
+        <p>Tienes derecho a:</p>
+        <ul>
+            <li>
+                <strong>Acceder:</strong> Todos tus datos están en tu ordenador,
+                en los archivos de la aplicación.
+            </li>
+            <li>
+                <strong>Eliminar:</strong> Puedes eliminar todos los datos simplemente
+                borrando los archivos de la aplicación.
+            </li>
+            <li>
+                <strong>Revocar acceso a Gmail:</strong> Puedes desconectar tu cuenta de Gmail
+                desde la configuración de la aplicación, o revocar el acceso desde
+                <a href="https://myaccount.google.com/permissions" target="_blank">tu cuenta de Google</a>.
+            </li>
+        </ul>
+
+        <h2>6. Uso por Menores</h2>
+
+        <p>
+            Emaús One está diseñada para ser utilizada por coordinadores y organizadores de retiros,
+            que son adultos responsables. La aplicación puede contener datos de participantes menores de edad,
+            los cuales son gestionados bajo la responsabilidad del organizador del retiro.
+        </p>
+
+        <h2>7. Cambios en esta Política</h2>
+
+        <p>
+            Podemos actualizar esta política de privacidad ocasionalmente.
+            Te notificaremos de cualquier cambio significativo a través de la aplicación
+            o en esta página web.
+        </p>
+
+        <h2>8. Contacto</h2>
+
+        <p>
+            Si tienes preguntas sobre esta política de privacidad o sobre el tratamiento de tus datos,
+            puedes contactarnos en:
+        </p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:soporte.emaus.one@gmail.com">soporte.emaus.one@gmail.com</a>
+            </li>
+        </ul>
+
+        <h2>9. Cumplimiento con Google API Services</h2>
+
+        <p>
+            El uso de información recibida de las APIs de Google por parte de Emaús One
+            cumple con la
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">
+                Política de Datos de Usuario de los Servicios API de Google
+            </a>,
+            incluyendo los requisitos de Uso Limitado.
+        </p>
+
+        <div class="highlight-box">
+            <p>
+                <strong>Declaración de Uso Limitado:</strong> El uso y transferencia de información
+                recibida de las APIs de Google a cualquier otra aplicación cumplirá con la
+                Política de Datos de Usuario de los Servicios API de Google, incluidos los
+                requisitos de Uso Limitado.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="/">Inicio</a>
+            <a href="mailto:soporte.emaus.one@gmail.com">Contacto</a>
+            <a href="https://github.com/ChatoDO1972/emaus_one">GitHub</a>
+        </div>
+        <p class="copyright">
+            © 2024-2026 Emaús One. Desarrollado con ❤️ para la comunidad Emaús.
+        </p>
+    </footer>
+</body>
+
+</html>
